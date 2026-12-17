@@ -1,0 +1,8 @@
+{
+  "original_amount": 100000.0,
+  "years": 10,
+  "annual_inflation_rate_percent": 5.0,
+  "future_purchasing_power": 61391.33,
+  "purchasing_power_loss": 38608.67,
+  "loss_percent": 38.6087
+}

@@ -1,0 +1,7 @@
+host: dovletmyrat.pythonanywhere.com
+accept: */*
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+content-length: 81
+content-type: application/json
