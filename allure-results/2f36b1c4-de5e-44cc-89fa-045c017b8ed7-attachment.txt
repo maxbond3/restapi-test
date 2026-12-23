@@ -1,1 +1,0 @@
-https://dovletmyrat.pythonanywhere.com/calc/health-metrics?monthly_income=200000&monthly_payments=50000

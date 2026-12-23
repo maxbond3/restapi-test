@@ -8,6 +8,9 @@ Standalone pytest suite for the financial calculator API hosted at
 - **Load tests** (`tests/test_load.py`): 10 tests, one per endpoint. Each sends
   30 requests through 10 parallel threads and records success rate, average /
   p95 / max response time and actual RPS.
+- **Failing tests** (`tests/test_failing.py`): intentionally failing tests kept
+  separate from the main suite (wrong expectations / stricter validation checks)
+  to demonstrate failure reporting.
 
 All request/response and load metrics are attached to the same Allure report.
 

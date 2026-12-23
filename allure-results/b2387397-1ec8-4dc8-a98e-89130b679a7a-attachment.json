@@ -1,8 +1,0 @@
-{
-  "original_amount": 1000.0,
-  "rate": 90.0,
-  "converted_before_fee": 90000.0,
-  "fee_percent": 1.0,
-  "fee_amount": 900.0,
-  "converted_after_fee": 89100.0
-}
